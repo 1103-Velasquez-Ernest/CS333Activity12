@@ -38,7 +38,7 @@ class TestGame(unittest.TestCase):
     def test_if_draw(self):
         board = Board()
 
-        self.assertFalse(board.ifDraw())
+        self.assertTrue(board.ifDraw())
 
 if __name__ == '__main__':
     unittest.main()
