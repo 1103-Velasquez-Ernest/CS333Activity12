@@ -5,4 +5,7 @@ class Game:
         self.currentPlayer = currentPlayer
 
     def rotatePlayer(self):
-        pass
+        if self.currentPlayer == "O":
+            self.currentPlayer = "X"
+        else:
+            self.currentPlayer = "O"
